@@ -1,0 +1,17 @@
+[project]
+name = "lc-tank-interactive"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "marimo>=0.22.4",
+    "matplotlib>=3.10.8",
+    "mcp>=1.27.0",
+    "numpy>=2.4.4",
+    "plotly>=6.6.0",
+    "scipy>=1.17.1",
+]
+
+[tool.marimo.runtime]
+output_max_bytes = 50_000_000
